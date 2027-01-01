@@ -12,7 +12,7 @@ Add the metrics artifact to your project:
 <dependency>
     <groupId>cloud.omas.sdk</groupId>
     <artifactId>metrics</artifactId>
-    <version>0.2.0</version>
+    <version>0.2.1</version>
 </dependency>
 ```
 
